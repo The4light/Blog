@@ -1,0 +1,282 @@
+/* styles/sectionsList.css */
+
+/* Main container wrapper - matches home page */
+.sections-container {
+  padding: 28px 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sections-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.sections-header h1 {
+  font-size: 2rem;
+  color: var(--text);
+}
+
+.create-section-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.create-section-btn:hover {
+  background: #1d4ed8;
+}
+
+.sections-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.section-card {
+  background: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.04);
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.section-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.section-card h3 {
+  font-size: 1.375rem;
+  margin: 0 0 0.5rem 0;
+  color: var(--text);
+}
+
+.section-card p {
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 0.75rem 0;
+}
+
+.section-card small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+
+/* styles/sectionDetail.css */
+
+/* Main container wrapper - matches home page */
+.section-detail-container {
+  padding: 28px 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.section-detail-header {
+  margin-bottom: 2rem;
+}
+
+.section-detail-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.section-detail-header p {
+  font-size: 1.1rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.posts-list {
+  margin: 2rem 0;
+}
+
+.post-item {
+  padding: 1.25rem;
+  background: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.04);
+  margin-bottom: 1.25rem;
+  transition: transform 0.2s;
+}
+
+.post-item:hover {
+  transform: translateY(-2px);
+}
+
+.post-item h4 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.25rem;
+}
+
+.post-item h4 a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.post-item h4 a:hover {
+  text-decoration: underline;
+}
+
+.post-item p {
+  color: var(--text);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.no-posts {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+  padding: 2rem;
+}
+
+.post-form {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #eee;
+}
+
+.post-form h3 {
+  margin-bottom: 1.25rem;
+  font-size: 1.375rem;
+}
+
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  margin-bottom: 1rem;
+}
+
+.post-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.post-form button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.post-form button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.post-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
+/* styles/sectionEdit.css */
+
+/* Main container wrapper - matches home page */
+.section-edit-wrapper {
+  padding: 28px 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.section-edit-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.04);
+}
+
+.section-edit-container h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.section-edit-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.section-edit-container input,
+.section-edit-container textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  margin-bottom: 1.25rem;
+}
+
+.section-edit-container textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.section-edit-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.section-edit-actions button {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.section-edit-actions .save {
+  background: var(--accent);
+  color: white;
+}
+
+.section-edit-actions .save:hover {
+  background: #1d4ed8;
+}
+
+.section-edit-actions .delete {
+  background: #fee2e2;
+  color: #ef4444;
+}
+
+.section-edit-actions .delete:hover {
+  background: #fecaca;
+}

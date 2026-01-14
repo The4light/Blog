@@ -1,0 +1,87 @@
+.sidebar {
+  width: 260px;
+  margin-right: 10px; /* Add this to create the gap */
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background-color: var(--card);
+  border-right: 1px solid rgba(219, 212, 212, 0.6);
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(16, 24, 40, 0.04);
+  /* Remove or adjust border-radius if necessary */
+  border-radius: 0;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+  cursor: pointer;
+  user-select: none;
+  margin-bottom: 24px; /* More space below logo */
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.sidebar-link {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 1rem;
+  color: #444;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background-color: rgba(37, 99, 235, 0.08); /* Soft accent tint */
+  color: var(--accent);
+}
+
+/* Push buttons to bottom */
+.sidebar-buttons {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(219, 212, 212, 0.5);
+}
+
+.write-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.write-btn:hover {
+  background-color: #1d4ed8; /* Slightly darker accent */
+}
+
+.write-icon {
+  width: 18px;
+  height: 18px;
+}

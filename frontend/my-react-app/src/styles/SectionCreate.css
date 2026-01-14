@@ -1,0 +1,84 @@
+/* styles/sectionCreate.css */
+.section-create-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.section-create-container h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.section-create-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.section-create-container input,
+.section-create-container textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  margin-bottom: 1.25rem;
+  transition: border-color 0.2s;
+}
+
+.section-create-container input:focus,
+.section-create-container textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.section-create-container textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.section-create-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.section-create-actions button {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.section-create-actions .primary {
+  background: var(--accent);
+  color: white;
+}
+
+.section-create-actions .primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.section-create-actions .secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.section-create-actions .secondary:hover {
+  background: rgba(37, 99, 235, 0.05);
+}

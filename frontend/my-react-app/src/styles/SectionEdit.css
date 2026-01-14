@@ -1,0 +1,74 @@
+  /* styles/sectionEdit.css */
+  .section-edit-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  .section-edit-container h1 {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .section-edit-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .section-edit-container input,
+  .section-edit-container textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-family: inherit;
+    margin-bottom: 1.25rem;
+  }
+
+  .section-edit-container textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+
+  .section-edit-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .section-edit-actions button {
+    flex: 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .section-edit-actions .save {
+    background: var(--accent);
+    color: white;
+  }
+
+  .section-edit-actions .save:hover {
+    background: #1d4ed8;
+  }
+
+  .section-edit-actions .delete {
+    background: #fee2e2;
+    color: #ef4444;
+  }
+
+  .section-edit-actions .delete:hover {
+    background: #fecaca;
+  }
